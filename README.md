@@ -1,3 +1,6 @@
+# ASTRAL ‼️
+https://github.com/spinfal/astral-plugins
+
 # NO LONGER IN DEVELOPMENT
 Hello there reader, this repo will be archived when Enmity ([Unbound](https://github.com/unbound-mod)) v3 releases. The code is a bit messy and hard to work with, so I'd like to start fresh :3\
 When the time comes, I will link my new repo within this README.
